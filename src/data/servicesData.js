@@ -22,8 +22,13 @@ export const services = [
       { step: '03', title: 'Application', desc: 'Two to three coats of premium paint applied by our skilled team for perfect coverage.' },
       { step: '04', title: 'Final Inspection', desc: 'We walk through with you and touch up anything that isn\'t perfect before we leave.' }
     ],
-    image: '/images/projects/painting.jpeg',
+    image: '/images/projects/exterior-paint-patio.jpg',
     gallery: [
+      '/images/projects/exterior-paint-patio.jpg',
+      '/images/projects/exterior-grey-villa.jpg',
+      '/images/projects/exterior-paint-front.jpg',
+      '/images/projects/exterior-paint-side.jpg',
+      '/images/projects/interior-tiling-living.jpg',
       '/images/projects/painting.jpeg',
       '/images/projects/painting3.jpeg',
       '/images/projects/painting4.jpeg',
@@ -66,8 +71,11 @@ export const services = [
       { step: '03', title: 'Precision Laying', desc: 'Every tile set to laser level with the correct adhesive for the application.' },
       { step: '04', title: 'Grouting & Sealing', desc: 'Professional grouting, edge trims, and sealing for longevity and easy maintenance.' }
     ],
-    image: '/images/projects/cool-bath.jpeg',
+    image: '/images/projects/porcelain-floor-tiling.jpg',
     gallery: [
+      '/images/projects/porcelain-floor-tiling.jpg',
+      '/images/projects/bathroom-marble-shower.jpg',
+      '/images/projects/interior-tiling-living.jpg',
       '/images/projects/cool-bath.jpeg',
       '/images/projects/cool-bath2.jpeg',
       '/images/projects/cool-bath4.jpeg',
@@ -107,8 +115,9 @@ export const services = [
       { step: '03', title: 'Installation', desc: 'Expert installation with precision cuts, expansion gaps, and proper acclimatisation.' },
       { step: '04', title: 'Sanding & Finishing', desc: 'Three-pass sanding and premium sealant or oil finish applied for a flawless result.' }
     ],
-    image: '/images/projects/woodenfloor.jpeg',
+    image: '/images/projects/wooden-floor-install.jpg',
     gallery: [
+      '/images/projects/wooden-floor-install.jpg',
       '/images/projects/woodenfloor.jpeg',
       '/images/projects/cool-floor2.jpeg',
       '/images/projects/cool-tamb.jpeg',
@@ -142,6 +151,7 @@ export const services = [
     image: '/images/projects/ceiling.jpeg',
     gallery: [
       '/images/projects/ceiling.jpeg',
+      '/images/projects/interior-tiling-living.jpg',
       '/images/projects/WhatsApp Image 2026-07-30 at 11.41.07 AM.jpeg',
       '/images/projects/WhatsApp Image 2026-07-30 at 11.41.08 AM (1).jpeg',
       '/images/projects/WhatsApp Image 2026-07-30 at 11.41.09 AM.jpeg'
@@ -173,6 +183,8 @@ export const services = [
     ],
     image: '/images/projects/drywalling-work.jpeg',
     gallery: [
+      '/images/projects/drywall-commercial-frame.jpg',
+      '/images/projects/drywall-skimming-work.jpg',
       '/images/projects/drywalling-hd.jpeg',
       '/images/projects/drywalling-work.jpeg',
       '/images/projects/drywalling-work2.jpeg',
@@ -243,6 +255,7 @@ export const services = [
     ],
     image: '/images/projects/shower.jpeg',
     gallery: [
+      '/images/projects/bathroom-marble-shower.jpg',
       '/images/projects/shower.jpeg',
       '/images/projects/cool-bath.jpeg',
       '/images/projects/cool-bath4.jpeg',
@@ -311,6 +324,10 @@ export const services = [
     ],
     image: '/images/building3.jpeg',
     gallery: [
+      '/images/projects/exterior-grey-villa.jpg',
+      '/images/projects/exterior-paint-front.jpg',
+      '/images/projects/exterior-paint-patio.jpg',
+      '/images/projects/exterior-paint-side.jpg',
       '/images/building3.jpeg',
       '/images/building4.jpeg',
       '/images/house-remodeling.jpeg',

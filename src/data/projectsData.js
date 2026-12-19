@@ -1,5 +1,41 @@
 export const projects = [
   {
+    id: 18,
+    title: 'Centurion Estate Villa — Modern Exterior Painting',
+    category: 'Painting',
+    serviceId: 'painting',
+    location: 'Centurion, Gauteng',
+    year: '2026',
+    image: '/images/projects/exterior-grey-villa.jpg',
+    blurb: 'Double-storey residence exterior transformation with charcoal trims and weatherguard coating.',
+    description: 'Complete exterior preparation, crack sealing, damp proofing, and two-coat architectural weatherguard paint finish in contemporary grey and charcoal accents.',
+    specs: [
+      { label: 'Scope', value: 'Full Exterior Repaint & Trim Detailing' },
+      { label: 'Finish', value: 'Weatherguard Architectural Matte' },
+      { label: 'Location', value: 'Centurion Estate' },
+      { label: 'Duration', value: '7 days' }
+    ],
+    featured: true
+  },
+  {
+    id: 19,
+    title: 'Luxury Marble-Tile Walk-In Shower & Tiling',
+    category: 'Tiling',
+    serviceId: 'tiling',
+    location: 'Pretoria, Gauteng',
+    year: '2026',
+    image: '/images/projects/bathroom-marble-shower.jpg',
+    blurb: 'Frameless glass shower enclosure with marble-veined porcelain walls and mosaic floor.',
+    description: 'Precision laser-level bathroom tiling featuring large-format marble-effect porcelain wall tiles, slip-resistant mosaic shower base, rain showerhead, and chrome glass enclosure.',
+    specs: [
+      { label: 'Wall Tiles', value: 'Marble-Veined Porcelain' },
+      { label: 'Shower Base', value: 'Natural Stone Mosaic' },
+      { label: 'Location', value: 'Pretoria East' },
+      { label: 'Duration', value: '5 days' }
+    ],
+    featured: true
+  },
+  {
     id: 1,
     title: 'Centurion Family Home — Full Building & Extension',
     category: 'Building',
@@ -290,10 +326,87 @@ export const projects = [
       { label: 'Location', value: 'Pretoria' }
     ],
     featured: false
+  },
+  {
+    id: 20,
+    title: 'Double-Storey Residence — Full Exterior Repaint',
+    category: 'Painting',
+    serviceId: 'painting',
+    location: 'Midrand, Gauteng',
+    year: '2026',
+    image: '/images/projects/exterior-paint-patio.jpg',
+    blurb: 'Complete exterior facelift across front facade, patio columns, balconies, and boundary walls.',
+    description: 'Full exterior surface restoration and warm neutral weatherproof coating across a double-storey family residence, including pillars, staircases, and side elevations.',
+    specs: [
+      { label: 'Coverage', value: 'Full Double-Storey Exterior' },
+      { label: 'Location', value: 'Midrand, Gauteng' },
+      { label: 'Duration', value: '6 days' }
+    ],
+    featured: false
+  },
+  {
+    id: 21,
+    title: 'Commercial Retail Fit-Out — Drywalling & Skimming',
+    category: 'Drywalling',
+    serviceId: 'drywalling',
+    location: 'Centurion, Gauteng',
+    year: '2026',
+    image: '/images/projects/drywall-commercial-frame.jpg',
+    blurb: 'Galvanised steel stud partition framing, fire-rated board cladding, and seamless joint skimming.',
+    description: 'Fast-track commercial retail partitioning using heavy-duty steel stud frames, pink fire-rated gypsum boards, and smooth plaster skimming ready for final paint.',
+    specs: [
+      { label: 'System', value: 'Steel Stud & Fire-Rated Board' },
+      { label: 'Location', value: 'Centurion, Gauteng' },
+      { label: 'Duration', value: '4 days' }
+    ],
+    featured: false
+  },
+  {
+    id: 22,
+    title: 'Residential Oak Laminate Wooden Flooring',
+    category: 'Wooden Floors',
+    serviceId: 'wooden-floors',
+    location: 'Centurion, Gauteng',
+    year: '2026',
+    image: '/images/projects/wooden-floor-install.jpg',
+    blurb: 'Precision-fitted natural oak laminate planks installed over moisture-barrier underlay.',
+    description: 'Supply and expert installation of durable oak-finish laminate wooden flooring with damp-proof underlayment, neat perimeter expansion joints, and matching skirting trims.',
+    specs: [
+      { label: 'Material', value: 'AC4 Natural Oak Laminate' },
+      { label: 'Underlay', value: 'Moisture-Barrier Foam' },
+      { label: 'Location', value: 'Centurion, Gauteng' }
+    ],
+    featured: false
+  },
+  {
+    id: 23,
+    title: 'Large-Format Gloss Porcelain Floor Tiling',
+    category: 'Tiling',
+    serviceId: 'tiling',
+    location: 'Centurion, Gauteng',
+    year: '2026',
+    image: '/images/projects/porcelain-floor-tiling.jpg',
+    blurb: 'Seamless large-format polished porcelain tiles laid across open-plan living and patio areas.',
+    description: 'Precision subfloor levelling and installation of rectified large-format porcelain floor tiles with ultra-narrow grout lines for a sleek, modern mirror finish.',
+    specs: [
+      { label: 'Tile Format', value: 'Large-Format Rectified Porcelain' },
+      { label: 'Location', value: 'Centurion, Gauteng' }
+    ],
+    featured: false
   }
 ];
 
 export const galleryImages = [
+  '/images/projects/exterior-grey-villa.jpg',
+  '/images/projects/exterior-paint-patio.jpg',
+  '/images/projects/exterior-paint-front.jpg',
+  '/images/projects/exterior-paint-side.jpg',
+  '/images/projects/bathroom-marble-shower.jpg',
+  '/images/projects/porcelain-floor-tiling.jpg',
+  '/images/projects/interior-tiling-living.jpg',
+  '/images/projects/wooden-floor-install.jpg',
+  '/images/projects/drywall-commercial-frame.jpg',
+  '/images/projects/drywall-skimming-work.jpg',
   '/images/projects/painting.jpeg',
   '/images/projects/cool-bath.jpeg',
   '/images/projects/woodenfloor.jpeg',
