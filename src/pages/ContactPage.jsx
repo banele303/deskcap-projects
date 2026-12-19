@@ -134,8 +134,8 @@ export default function ContactPage({ showToast }) {
                   </div>
                   <div>
                     <div className="text-xs font-semibold tracking-wide uppercase text-[#7A6B5E] mb-1">Email Us</div>
-                    <a href="mailto:swdandflooringsa@gmail.com" className="text-[#1F1611] font-semibold hover:text-[#B8651B] transition-colors break-all text-sm">
-                      swdandflooringsa@gmail.com
+                    <a href="mailto:deskabrenovations01@gmail.com" className="text-[#1F1611] font-semibold hover:text-[#B8651B] transition-colors break-all text-sm">
+                      deskabrenovations01@gmail.com
                     </a>
                     <div className="text-xs text-[#7A6B5E] mt-1">We reply within 48 hours</div>
                   </div>
@@ -179,12 +179,12 @@ export default function ContactPage({ showToast }) {
                   <div>
                     <div className="text-xs font-semibold tracking-wide uppercase text-[#7A6B5E] mb-1">WhatsApp</div>
                     <a
-                      href="https://wa.me/27639148319?text=Hi%20Deskab%20Projects%2C%20I%27d%20like%20a%20quote%20for..."
+                      href="https://wa.me/27747404229?text=Hi%20Deskab%20Projects%2C%20I%27d%20like%20a%20quote%20for..."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-[#1F1611] font-semibold hover:text-[#B8651B] transition-colors"
                     >
-                      Chat on WhatsApp
+                      074 740 4229 — Chat on WhatsApp
                     </a>
                     <div className="text-xs text-[#7A6B5E] mt-1">Quick response Â· Monâ€“Sat 7:00â€“18:00</div>
                   </div>
@@ -200,8 +200,8 @@ export default function ContactPage({ showToast }) {
                 <p className="text-sm text-white/70 mb-4">
                   For plumbing emergencies (burst pipes, blocked drains) or electrical faults â€” contact us for urgent response across Centurion and Pretoria.
                 </p>
-                <a href="mailto:swdandflooringsa@gmail.com" className="text-[#E8A04E] font-semibold text-sm flex items-center gap-2 hover:gap-3 transition-all">
-                  swdandflooringsa@gmail.com
+                <a href="mailto:deskabrenovations01@gmail.com" className="text-[#E8A04E] font-semibold text-sm flex items-center gap-2 hover:gap-3 transition-all">
+                  deskabrenovations01@gmail.com
                   <ArrowRight className="w-4 h-4" />
                 </a>
               </div>

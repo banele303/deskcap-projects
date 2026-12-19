@@ -45,8 +45,8 @@ export default function Footer({ setCurrentPage, showToast }) {
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-[#E8A04E] flex-shrink-0" />
-                <a href="mailto:swdandflooringsa@gmail.com" className="hover:text-white transition-colors">
-                  swdandflooringsa@gmail.com
+                <a href="mailto:deskabrenovations01@gmail.com" className="hover:text-white transition-colors">
+                  deskabrenovations01@gmail.com
                 </a>
               </div>
               <div className="text-xs text-white/50 space-y-1 mt-3 pt-3 border-t border-white/10">
@@ -123,7 +123,7 @@ export default function Footer({ setCurrentPage, showToast }) {
               </button>
             </form>
             <div className="mt-6 pt-6 border-t border-white/10 text-xs text-white/40 space-y-1">
-              <div>swdandflooringsa@gmail.com</div>
+              <div>deskabrenovations01@gmail.com</div>
               <div>Olievenhoutbosch, Centurion, 0187</div>
               <div>Gauteng, South Africa</div>
             </div>

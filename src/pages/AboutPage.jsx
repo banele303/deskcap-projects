@@ -20,7 +20,7 @@ export default function AboutPage({ setCurrentPage }) {
             <div className="flex items-center gap-2"><MapPin className="w-4 h-4 text-[#E8A04E]" /> Olievenhoutbosch, Centurion, 0187, South Africa</div>
             <span>Â·</span>
             <div className="flex items-center gap-2"><Mail className="w-4 h-4 text-[#E8A04E]" />
-              <a href="mailto:swdandflooringsa@gmail.com" className="hover:text-white transition-colors">swdandflooringsa@gmail.com</a>
+              <a href="mailto:deskabrenovations01@gmail.com" className="hover:text-white transition-colors">deskabrenovations01@gmail.com</a>
             </div>
           </div>
         </div>
@@ -61,7 +61,7 @@ export default function AboutPage({ setCurrentPage }) {
                   <div><strong className="text-[#7A6B5E] font-medium">Tax Ref:</strong> 9765578191</div>
                 </div>
                 <div className="text-xs text-[#7A6B5E] pt-1">
-                  Email: <a href="mailto:swdandflooringsa@gmail.com" className="text-[#B8651B] font-semibold hover:underline">swdandflooringsa@gmail.com</a>
+                  Email: <a href="mailto:deskabrenovations01@gmail.com" className="text-[#B8651B] font-semibold hover:underline">deskabrenovations01@gmail.com</a>
                 </div>
               </div>
             </div>
